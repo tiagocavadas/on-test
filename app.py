@@ -9,7 +9,7 @@ sns.set_theme(style="whitegrid", palette="muted")
 
 @st.cache_data
 def load_data():
-    xls = pd.ExcelFile('/content/ON_Case_Dataset.xlsx')
+    xls = pd.ExcelFile('ON_Case_Dataset.xlsx')
     inv    = pd.read_excel(xls, "Inventory_Snapshot")
     orders = pd.read_excel(xls, "Orders_Fulfillment")
     alloc  = pd.read_excel(xls, "Allocation_Plan_vs_Actual")
